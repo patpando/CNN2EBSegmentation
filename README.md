@@ -68,6 +68,12 @@ TRAINING COMPLETE!
 📁 Directory structure:
 
    ├── 1_processed_data/     - Processed images and masks
+   ├── 2_visualizations/     - Dataset visualizations
+   ├── 3_training/           - Training curves and history
+   ├── 4_predictions/        - Model predictions
+   └── 5_model/              - Saved models
+
+   ├── 1_processed_data/     - Processed images and masks
 
 <img width="1661" height="761" alt="image" src="https://github.com/user-attachments/assets/365f45c1-89d9-4ec8-a18d-e2ed84fcfdfb" />
 
